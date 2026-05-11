@@ -1,0 +1,19 @@
+torch
+torchvision
+matplotlib
+numpy
+pandas
+scikit-learn
+tqdm
+opencv-python
+statsmodels 
+seaborn
+dask
+# from dask.distributed import Client
+####
+mod
+blobfile
+wandb
+plotly
+sympy
+
