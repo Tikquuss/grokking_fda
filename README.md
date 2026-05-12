@@ -7,12 +7,13 @@ The notebooks are included in the code.
 
 | Figures | Notebook                |
 |---------|-------------------------|
-|    1    | notebooks/complex_number_perturbation.ipynb|
-|    2,3    | notebooks/MLP_representation_learning.ipynb|
-|    4,5,6,10,11,12,13    | notebooks/all_tensors_n=2.ipynb|
-|    7    | notebooks/matrix_algebra.ipynb|
-|    8,9    | notebooks/rnn_lstm_cnn_tensor.ipynb|
-|    .    | notebooks/gpt.ipynb|
+|    1    | [notebooks/complex_number_perturbation.ipynb](notebooks/complex_number_perturbation.ipynb)|
+|    2(a), 3(a)    | [notebooks/MLP_representation_learning.ipynb](notebooks/MLP_representation_learning.ipynb)|
+|    4,5,6,11,12,13,14    |  [notebooks/all_tensors_n=2.ipynb](notebooks/all_tensors_n=2.ipynb)|
+|    7    | [notebooks/matrix_algebra.ipynb](notebooks/matrix_algebra.ipynb)|
+|    2(b), 3(b), 8    | [notebooks/language_modeling.ipynb](notebooks/language_modeling.ipynb)|
+|    9,10    | [notebooks/classifier.ipynb](notebooks/classifier.ipynb)|
+
 
 
 
